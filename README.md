@@ -7,7 +7,7 @@
 
 <br>
 
-<sub><a href="https://lettersandspace.straw.page" target="_blank">straw</a>　　 𓐇　　<a href="https://guns.lol/mysonxiaolang" target="_blank">guns.lol</a></sub>\
+<sub><a href="https://lettersandspace.straw.page" target="_blank">straw</a>　　 𓐇　　<a href="https://guns.lol/misonlixiaolang" target="_blank">guns.lol</a></sub>\
 ‎ 
 ‎ 
 
